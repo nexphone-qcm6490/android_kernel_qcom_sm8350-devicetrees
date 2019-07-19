@@ -4,3 +4,6 @@ vendor := $(src)
 ifneq "$(wildcard $(vendor)/qcom)" ""
 	subdir-y += qcom
 endif
+
+# Silence warnings
+DTC_FLAGS += -q
